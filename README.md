@@ -2,17 +2,17 @@
 
 Free PDF guides from the **@official_dredd** TikTok videos: one free AI tool for students every day.
 
-**Easiest way to download:** https://holladredd.github.io/free-ai-guides
+**All guides:** https://holladredd.github.io/free-ai-guides
 
-| Word from the video | Guide | PDF |
+| Word from the video | Guide page | PDF |
 |---|---|---|
-| SLIDES | Gamma: a full slide deck from one prompt | [Download](guides/gamma-slides.pdf) |
-| ARENA | Arena: every top AI in one free site | [Download](guides/arena.pdf) |
-| STUDENT | 5 free AI tools for students | [Download](guides/5-free-ai-tools-for-students.pdf) |
-| EFFECTS | 17 video effects made with code | [Download](guides/17-video-effects.pdf) |
-| PROMPTS | How AI image generators work + prompts | [Download](guides/ai-image-prompts.pdf) |
-| GOOGLE | Google's free AI tools nobody talks about | [Download](guides/google-free-ai-tools.pdf) |
-| SITES | 4 websites that feel illegal to know (all legal) | [Download](guides/4-websites.pdf) |
-| LIST | The AI toolkit 2026: best AI for every task | [Download](guides/ai-toolkit-2026.pdf) |
+| SLIDES | [Gamma: a full slide deck from one prompt](https://holladredd.github.io/free-ai-guides/slides/) | [PDF](guides/gamma-slides.pdf) |
+| ARENA | [Arena: ask 2 top AIs the same question, free](https://holladredd.github.io/free-ai-guides/arena/) | [PDF](guides/arena.pdf) |
+| STUDENT | [5 free AI tools for students](https://holladredd.github.io/free-ai-guides/student/) | [PDF](guides/5-free-ai-tools-for-students.pdf) |
+| EFFECTS | [17 video effects: what each does and when to use it](https://holladredd.github.io/free-ai-guides/effects/) | [PDF](guides/17-video-effects.pdf) |
+| PROMPTS | [The prompt formula + 20 example image prompts](https://holladredd.github.io/free-ai-guides/prompts/) | [PDF](guides/ai-image-prompts.pdf) |
+| GOOGLE | [Google's free AI tools nobody talks about](https://holladredd.github.io/free-ai-guides/google/) | [PDF](guides/google-free-ai-tools.pdf) |
+| SITES | [4 websites that feel illegal to know (all legal)](https://holladredd.github.io/free-ai-guides/sites/) | [PDF](guides/4-websites.pdf) |
+| LIST | [The AI toolkit 2026: the right AI for every task](https://holladredd.github.io/free-ai-guides/list/) | [PDF](guides/ai-toolkit-2026.pdf) |
 
 Each guide was checked against the tool's own website on the date printed inside it.
