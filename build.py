@@ -17,7 +17,7 @@ h1{{font-size:32px;line-height:1.1;margin:10px 0 8px}}h1 span{{color:#f2b134}}
 p{{color:#c9cbd3;line-height:1.5}}
 .g{{display:block;position:relative;background:#1b1e29;border:1px solid #2a2e3d;border-radius:16px;padding:16px 16px 16px;margin:12px 0;color:inherit;text-decoration:none}}
 .g:target{{border-color:#f2b134;box-shadow:0 0 0 3px rgba(242,177,52,.35)}}
-.g b{{display:block;font-size:18px;margin:8px 0 4px;padding-right:96px}}.g small{{color:#9a9eac}}
+.g b{{display:block;font-size:18px;margin:8px 0 4px;padding-right:124px}}.g small{{color:#9a9eac}}
 .k{{font-size:12px;font-weight:800;letter-spacing:.06em;color:#f2b134}}
 .dl{{position:absolute;right:14px;top:50%;transform:translateY(-50%);background:#f2b134;color:#16171c;font-weight:800;padding:9px 12px;border-radius:10px;font-size:14px}}
 footer{{color:#777;font-size:13px;margin-top:30px}}
