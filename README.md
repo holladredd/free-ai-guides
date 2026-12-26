@@ -6,6 +6,7 @@ Free PDF guides from the **@official_dredd** TikTok videos: one free AI tool for
 
 | Word from the video | Guide page | PDF |
 |---|---|---|
+| QUIZ | [Knowt: turn your notes into a quiz](https://holladredd.github.io/free-ai-guides/quiz/) | [PDF](guides/knowt-quiz.pdf) |
 | NOTES | [TurboScribe: turn a lecture recording into notes](https://holladredd.github.io/free-ai-guides/notes/) | [PDF](guides/turboscribe-notes.pdf) |
 | SLIDES | [Gamma: a full slide deck from one prompt](https://holladredd.github.io/free-ai-guides/slides/) | [PDF](guides/gamma-slides.pdf) |
 | ARENA | [Arena: ask 2 top AIs the same question, free](https://holladredd.github.io/free-ai-guides/arena/) | [PDF](guides/arena.pdf) |
