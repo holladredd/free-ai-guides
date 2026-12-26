@@ -6,6 +6,7 @@ Free PDF guides from the **@official_dredd** TikTok videos: one free AI tool for
 
 | Word from the video | Guide page | PDF |
 |---|---|---|
+| 2027 | [5 free AI tools to start 2027](https://holladredd.github.io/free-ai-guides/2027/) | [PDF](guides/new-year-2027.pdf) |
 | PDF | [ChatPDF: ask your reading anything](https://holladredd.github.io/free-ai-guides/pdf/) | [PDF](guides/chatpdf.pdf) |
 | QUIZ | [Knowt: turn your notes into a quiz](https://holladredd.github.io/free-ai-guides/quiz/) | [PDF](guides/knowt-quiz.pdf) |
 | NOTES | [TurboScribe: turn a lecture recording into notes](https://holladredd.github.io/free-ai-guides/notes/) | [PDF](guides/turboscribe-notes.pdf) |
